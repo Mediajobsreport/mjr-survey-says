@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T21:28:35.301Z",
+  "updated_at": "2026-12-02T05:50:37.883Z",
   "count": 84,
   "items": [
     {
@@ -31,20 +31,6 @@
       "auto_generated": true
     },
     {
-      "id": "06797e0eea223aaa",
-      "topic": "Work",
-      "question": "How many American workers already believe AI will make their working life worse rather than better , while AI usage remains concentrated among higher-income, college-educated, white-collar employees?",
-      "answer": "2 in 3",
-      "stat": "2 in 3",
-      "context": "Finding: Two in three American workers already believe AI will make their working life worse rather than better , while AI usage remains concentrated among higher-income, college-educated, white-collar employees .",
-      "talk": "What everyday task are you most willing to hand over to AI?",
-      "source": "Ipsos",
-      "source_url": "https://www.ipsos.com/en-us/beyond-adoption-measuring-ais-real-world-impact-people-work-and-communities",
-      "source_date": "2026-11-23",
-      "published_at": "2026-11-23",
-      "auto_generated": true
-    },
-    {
       "id": "358ec744a419c501",
       "topic": "Shopping",
       "question": "How many Americans say they are more likely to keep extra essentials like food, water and batteries on hand, according to new data from the Ipsos Consumer Tracker?",
@@ -54,6 +40,20 @@
       "talk": "What purchase or shopping habit have you changed the most lately?",
       "source": "Ipsos",
       "source_url": "https://www.ipsos.com/en-us/four-ten-say-they-are-hoarding-more-case-emergencies",
+      "source_date": "2026-11-23",
+      "published_at": "2026-11-23",
+      "auto_generated": true
+    },
+    {
+      "id": "06797e0eea223aaa",
+      "topic": "Work",
+      "question": "How many American workers already believe AI will make their working life worse rather than better , while AI usage remains concentrated among higher-income, college-educated, white-collar employees?",
+      "answer": "2 in 3",
+      "stat": "2 in 3",
+      "context": "Finding: Two in three American workers already believe AI will make their working life worse rather than better , while AI usage remains concentrated among higher-income, college-educated, white-collar employees .",
+      "talk": "What everyday task are you most willing to hand over to AI?",
+      "source": "Ipsos",
+      "source_url": "https://www.ipsos.com/en-us/beyond-adoption-measuring-ais-real-world-impact-people-work-and-communities",
       "source_date": "2026-11-23",
       "published_at": "2026-11-23",
       "auto_generated": true
