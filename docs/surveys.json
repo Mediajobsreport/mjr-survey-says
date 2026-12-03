@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-02T05:50:37.883Z",
+  "updated_at": "2026-12-03T10:18:24.629Z",
   "count": 84,
   "items": [
+    {
+      "id": "06797e0eea223aaa",
+      "topic": "Work",
+      "question": "How many American workers already believe AI will make their working life worse rather than better , while AI usage remains concentrated among higher-income, college-educated, white-collar employees?",
+      "answer": "2 in 3",
+      "stat": "2 in 3",
+      "context": "Finding: Two in three American workers already believe AI will make their working life worse rather than better , while AI usage remains concentrated among higher-income, college-educated, white-collar employees .",
+      "talk": "What everyday task are you most willing to hand over to AI?",
+      "source": "Ipsos",
+      "source_url": "https://www.ipsos.com/en-us/beyond-adoption-measuring-ais-real-world-impact-people-work-and-communities",
+      "source_date": "2026-12-02",
+      "published_at": "2026-12-02",
+      "auto_generated": true
+    },
     {
       "id": "cb4f08b618dccc5c",
       "topic": "Life & Culture",
@@ -40,20 +54,6 @@
       "talk": "What purchase or shopping habit have you changed the most lately?",
       "source": "Ipsos",
       "source_url": "https://www.ipsos.com/en-us/four-ten-say-they-are-hoarding-more-case-emergencies",
-      "source_date": "2026-11-23",
-      "published_at": "2026-11-23",
-      "auto_generated": true
-    },
-    {
-      "id": "06797e0eea223aaa",
-      "topic": "Work",
-      "question": "How many American workers already believe AI will make their working life worse rather than better , while AI usage remains concentrated among higher-income, college-educated, white-collar employees?",
-      "answer": "2 in 3",
-      "stat": "2 in 3",
-      "context": "Finding: Two in three American workers already believe AI will make their working life worse rather than better , while AI usage remains concentrated among higher-income, college-educated, white-collar employees .",
-      "talk": "What everyday task are you most willing to hand over to AI?",
-      "source": "Ipsos",
-      "source_url": "https://www.ipsos.com/en-us/beyond-adoption-measuring-ais-real-world-impact-people-work-and-communities",
       "source_date": "2026-11-23",
       "published_at": "2026-11-23",
       "auto_generated": true
