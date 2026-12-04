@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-03T10:18:24.629Z",
-  "count": 84,
+  "updated_at": "2026-12-04T17:03:21.689Z",
+  "count": 85,
   "items": [
+    {
+      "id": "ed70a08d2e5669c1",
+      "topic": "Money",
+      "question": "How many Americans say they have favorite products that they aren't willing to switch?",
+      "answer": "2 in 3",
+      "stat": "2 in 3",
+      "context": "Finding: Two in three Americans say they have favorite products that they aren't willing to switch.",
+      "talk": "Does this finding match the way you are spending, saving or giving right now?",
+      "source": "Ipsos",
+      "source_url": "https://www.ipsos.com/en-us/how-winning-brands-are-making-themselves-essential-tight-economy",
+      "source_date": "2026-12-03",
+      "published_at": "2026-12-03",
+      "auto_generated": true
+    },
     {
       "id": "06797e0eea223aaa",
       "topic": "Work",
