@@ -1,6 +1,18 @@
 {
   "history": [
     {
+      "date": "2026-12-08",
+      "ids": [
+        "ed72a0a5900fc135",
+        "303476449717f4f2",
+        "98b6e652ce08f78e",
+        "6a76eff007e30aad",
+        "1538582b56b60255",
+        "5b8219cf60d8502f",
+        "ipsos-online-discounts-20260410"
+      ]
+    },
+    {
       "date": "2026-12-07",
       "ids": [
         "31544c690b451cee",
@@ -346,18 +358,6 @@
         "0a8f631e908d7159",
         "298bb53a45719b14",
         "ipsos-streaming-cancel-20260424"
-      ]
-    },
-    {
-      "date": "2026-11-07",
-      "ids": [
-        "31544c690b451cee",
-        "98b6e652ce08f78e",
-        "73a402c3a99feb7b",
-        "6a76eff007e30aad",
-        "8acafbcf2792490f",
-        "ipsos-fastfood-human-20260828",
-        "5082294ac5389b54"
       ]
     }
   ]
