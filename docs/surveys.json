@@ -1,7 +1,35 @@
 {
-  "updated_at": "2026-12-08T20:30:24.401Z",
-  "count": 85,
+  "updated_at": "2026-12-09T23:29:33.936Z",
+  "count": 87,
   "items": [
+    {
+      "id": "0f0c5584c8aea68a",
+      "topic": "Life & Culture",
+      "question": "What percentage of U.S. adults are ‘Very’ Interested in History, and Their Interest Extends Beyond Just Documentaries?",
+      "answer": "42%",
+      "stat": "42%",
+      "context": "Finding: 42% of U.S. Adults Are ‘Very’ Interested in History, and Their Interest Extends Beyond Just Documentaries",
+      "talk": "Does this number surprise you, or does it sound about right?",
+      "source": "CivicScience",
+      "source_url": "https://civicscience.com/42-of-u-s-adults-are-very-interested-in-history-and-their-interest-extends-beyond-just-documentaries/",
+      "source_date": "2026-12-08",
+      "published_at": "2026-12-08",
+      "auto_generated": true
+    },
+    {
+      "id": "f354c935d03c7a8f",
+      "topic": "Life & Culture",
+      "question": "What percentage of Americans Read Six or More Books a Year, and Print Remains the Top Format?",
+      "answer": "37%",
+      "stat": "37%",
+      "context": "Finding: 37% of Americans Read Six or More Books a Year, and Print Remains the Top Format",
+      "talk": "Does this number surprise you, or does it sound about right?",
+      "source": "CivicScience",
+      "source_url": "https://civicscience.com/37-of-americans-read-six-or-more-books-a-year-and-print-remains-the-top-format/",
+      "source_date": "2026-12-08",
+      "published_at": "2026-12-08",
+      "auto_generated": true
+    },
     {
       "id": "ed70a08d2e5669c1",
       "topic": "Money",
