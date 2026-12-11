@@ -1,7 +1,35 @@
 {
-  "updated_at": "2026-12-09T23:29:33.936Z",
-  "count": 87,
+  "updated_at": "2026-12-11T01:36:48.315Z",
+  "count": 89,
   "items": [
+    {
+      "id": "5db2684af0caba49",
+      "topic": "Family & Life",
+      "question": "How many U.S. Mothers Living With a Partner Are Stay-at-Home Moms?",
+      "answer": "1 in 5",
+      "stat": "1 in 5",
+      "context": "Finding: About 1 in 5 U.S. Mothers Living With a Partner Are Stay-at-Home Moms",
+      "talk": "Would your family or friends agree with this finding?",
+      "source": "Pew Research Center",
+      "source_url": "https://www.pewresearch.org/social-trends/2026/12/10/about-1-in-5-u-s-mothers-living-with-a-partner-are-stay-at-home-moms/",
+      "source_date": "2026-12-10",
+      "published_at": "2026-12-10",
+      "auto_generated": true
+    },
+    {
+      "id": "4787a8b4a315dcbd",
+      "topic": "Life & Culture",
+      "question": "What percentage of U.S. adults are ‘Very’ Interested in History, and Their Interest Extends Beyond Documentaries?",
+      "answer": "42%",
+      "stat": "42%",
+      "context": "Finding: 42% of U.S. Adults Are ‘Very’ Interested in History, and Their Interest Extends Beyond Documentaries",
+      "talk": "Does this number surprise you, or does it sound about right?",
+      "source": "CivicScience",
+      "source_url": "https://civicscience.com/42-of-u-s-adults-are-very-interested-in-history-and-their-interest-extends-beyond-just-documentaries/",
+      "source_date": "2026-12-08",
+      "published_at": "2026-12-08",
+      "auto_generated": true
+    },
     {
       "id": "0f0c5584c8aea68a",
       "topic": "Life & Culture",

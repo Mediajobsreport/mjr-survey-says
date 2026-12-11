@@ -1,6 +1,18 @@
 {
   "history": [
     {
+      "date": "2026-12-11",
+      "ids": [
+        "7f9bae0545b59620",
+        "5db2684af0caba49",
+        "ed70a08d2e5669c1",
+        "7dd16e29e800df83",
+        "7e7c3b29f4d26ca5",
+        "ee87f7bd1b7e8b15",
+        "69805d9ef157de2b"
+      ]
+    },
+    {
       "date": "2026-12-09",
       "ids": [
         "cb4f08b618dccc5c",
@@ -346,18 +358,6 @@
         "c17449d924fe4d3b",
         "87ae4f4404e6728c",
         "69805d9ef157de2b"
-      ]
-    },
-    {
-      "date": "2026-11-09",
-      "ids": [
-        "a1dd2677c6e9484e",
-        "f0f7a0b55993e408",
-        "d0cb5df0758a6604",
-        "f64dddda503b1d19",
-        "715e91c8419baefc",
-        "9502aefe02070071",
-        "ipsos-online-discounts-20260410"
       ]
     }
   ]
