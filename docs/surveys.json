@@ -1,7 +1,35 @@
 {
-  "updated_at": "2026-12-11T01:36:48.315Z",
-  "count": 89,
+  "updated_at": "2026-12-12T01:34:45.428Z",
+  "count": 91,
   "items": [
+    {
+      "id": "035dcc18dc4cc672",
+      "topic": "Family & Life",
+      "question": "What percentage of Latter-day Saints ages 30 and older have had four or more children?",
+      "answer": "35%",
+      "stat": "35%",
+      "context": "Finding: 35% of Latter-day Saints ages 30 and older have had four or more children.",
+      "talk": "Would your family or friends agree with this finding?",
+      "source": "Pew Research Center",
+      "source_url": "https://www.pewresearch.org/short-reads/2026/12/11/latter-day-saints-tend-to-have-more-children-and-atheists-and-agnostics-fewer-than-americans-overall/",
+      "source_date": "2026-12-11",
+      "published_at": "2026-12-11",
+      "auto_generated": true
+    },
+    {
+      "id": "39ea11960cdc82c9",
+      "topic": "Family & Life",
+      "question": "What percentage of Latter-day Saints ages 30 and older have had four or more children. That’s a much higher share than for any other religious group we can analyze separately?",
+      "answer": "35%",
+      "stat": "35%",
+      "context": "Finding: 35% of Latter-day Saints ages 30 and older have had four or more children. That’s a much higher share than for any other religious group we can analyze separately.",
+      "talk": "Would your family or friends agree with this finding?",
+      "source": "Pew Research Center",
+      "source_url": "https://www.pewresearch.org/short-reads/2026/12/11/latter-day-saints-tend-to-have-more-children-and-atheists-and-agnostics-fewer-than-americans-overall/",
+      "source_date": "2026-12-11",
+      "published_at": "2026-12-11",
+      "auto_generated": true
+    },
     {
       "id": "5db2684af0caba49",
       "topic": "Family & Life",
