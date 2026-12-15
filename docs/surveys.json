@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-13T23:51:08.956Z",
-  "count": 91,
+  "updated_at": "2026-12-15T05:15:27.196Z",
+  "count": 93,
   "items": [
+    {
+      "id": "7e1eb643cdfa044b",
+      "topic": "Money",
+      "question": "What percentage of outerwear shoppers have altered their winter clothing buying habits amid unseasonable weather?",
+      "answer": "49%",
+      "stat": "49%",
+      "context": "Finding: 49% of outerwear shoppers have altered their winter clothing buying habits amid unseasonable weather.",
+      "talk": "What type of cause are you most likely to donate to, and what makes you trust an organization enough to give?",
+      "source": "CivicScience",
+      "source_url": "https://civicscience.com/3-things-to-know-weather-impacts-on-outerwear-buying-charitable-giving-intent-and-rising-pinterest-usage/",
+      "source_date": "2026-12-14",
+      "published_at": "2026-12-14",
+      "auto_generated": true
+    },
     {
       "id": "035dcc18dc4cc672",
       "topic": "Family & Life",
@@ -26,6 +40,20 @@
       "talk": "Would your family or friends agree with this finding?",
       "source": "Pew Research Center",
       "source_url": "https://www.pewresearch.org/short-reads/2026/12/11/latter-day-saints-tend-to-have-more-children-and-atheists-and-agnostics-fewer-than-americans-overall/",
+      "source_date": "2026-12-11",
+      "published_at": "2026-12-11",
+      "auto_generated": true
+    },
+    {
+      "id": "fb35aeba191ee35e",
+      "topic": "Life & Culture",
+      "question": "How many Americans say it is harder to afford gifts this holiday season?",
+      "answer": "2 in 5",
+      "stat": "2 in 5",
+      "context": "Finding: Two in five Americans say it is harder to afford gifts this holiday season",
+      "talk": "Does this number surprise you, or does it sound about right?",
+      "source": "Ipsos",
+      "source_url": "https://www.ipsos.com/en-us/two-five-americans-say-it-harder-afford-gifts-holiday-season",
       "source_date": "2026-12-11",
       "published_at": "2026-12-11",
       "auto_generated": true
