@@ -1,6 +1,18 @@
 {
   "history": [
     {
+      "date": "2026-12-16",
+      "ids": [
+        "cb4f08b618dccc5c",
+        "5b20cff38e30be99",
+        "356432be178bd21c",
+        "39ea11960cdc82c9",
+        "06797e0eea223aaa",
+        "6a9bdc01c08b7bc3",
+        "c66d4f20a6e6f8a7"
+      ]
+    },
+    {
       "date": "2026-12-15",
       "ids": [
         "c17449d924fe4d3b",
@@ -346,18 +358,6 @@
         "6a76eff007e30aad",
         "8acafbcf2792490f",
         "5cd4723f518b61aa"
-      ]
-    },
-    {
-      "date": "2026-11-13",
-      "ids": [
-        "7b134ce16797beb6",
-        "b0ed0fa601ff64fd",
-        "7f313e485fe1fcd9",
-        "71429af644fb3e72",
-        "ee87f7bd1b7e8b15",
-        "155850021043809c",
-        "ipsos-human-food-20260828"
       ]
     }
   ]

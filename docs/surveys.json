@@ -1,7 +1,35 @@
 {
-  "updated_at": "2026-12-15T05:15:27.196Z",
-  "count": 93,
+  "updated_at": "2026-12-16T03:46:08.634Z",
+  "count": 95,
   "items": [
+    {
+      "id": "5b20cff38e30be99",
+      "topic": "Technology",
+      "question": "What percentage of U.S. Adults Plan to Buy New Furniture in the Next 12 Months, and AI Is Poised to Play a Key Role?",
+      "answer": "49%",
+      "stat": "49%",
+      "context": "Finding: 49% of U.S. Adults Plan to Buy New Furniture in the Next 12 Months, and AI Is Poised to Play a Key Role",
+      "talk": "What everyday task are you most willing to hand over to AI?",
+      "source": "CivicScience",
+      "source_url": "https://civicscience.com/49-of-u-s-adults-plan-to-buy-new-furniture-in-the-next-12-months-and-ai-is-poised-to-play-a-key-role/",
+      "source_date": "2026-12-15",
+      "published_at": "2026-12-15",
+      "auto_generated": true
+    },
+    {
+      "id": "356432be178bd21c",
+      "topic": "Entertainment",
+      "question": "How many viewers will watch with live TV streaming services such as YouTube TV, driven by a hefty share of Gen Zers?",
+      "answer": "3 in 10",
+      "stat": "3 in 10",
+      "context": "Finding: Nearly 3 in 10 viewers will watch with live TV streaming services such as YouTube TV, driven by a hefty share of Gen Zers.",
+      "talk": "Does this match your own viewing, listening or entertainment habits?",
+      "source": "CivicScience",
+      "source_url": "https://civicscience.com/tis-the-season-for-streaming-second-screens-and-subscription-fatigue/",
+      "source_date": "2026-12-15",
+      "published_at": "2026-12-15",
+      "auto_generated": true
+    },
     {
       "id": "7e1eb643cdfa044b",
       "topic": "Money",
