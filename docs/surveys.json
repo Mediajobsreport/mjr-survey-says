@@ -1,7 +1,35 @@
 {
-  "updated_at": "2026-12-16T03:46:08.634Z",
-  "count": 95,
+  "updated_at": "2026-12-16T18:58:21.552Z",
+  "count": 97,
   "items": [
+    {
+      "id": "eb04e209505efdee",
+      "topic": "Life & Culture",
+      "question": "How many Americans say seasonal stressors leave them overwhelmed?",
+      "answer": "1 in 5",
+      "stat": "1 in 5",
+      "context": "Finding: 1 in 5 Americans say seasonal stressors leave them overwhelmed",
+      "talk": "Does this number surprise you, or does it sound about right?",
+      "source": "Talker Research",
+      "source_url": "https://talker.news/2026/12/16/top-stressors-causing-holiday-overwhelm-for-adults/",
+      "source_date": "2026-12-16",
+      "published_at": "2026-12-16",
+      "auto_generated": true
+    },
+    {
+      "id": "b580354c5b99c631",
+      "topic": "Life & Culture",
+      "question": "How many Americans say seasonal stressors leave them overwhelmed appeared first on Talker?",
+      "answer": "1 in 5",
+      "stat": "1 in 5",
+      "context": "Finding: 1 in 5 Americans say seasonal stressors leave them overwhelmed appeared first on Talker .",
+      "talk": "Does this number surprise you, or does it sound about right?",
+      "source": "Talker Research",
+      "source_url": "https://talker.news/2026/12/16/top-stressors-causing-holiday-overwhelm-for-adults/",
+      "source_date": "2026-12-16",
+      "published_at": "2026-12-16",
+      "auto_generated": true
+    },
     {
       "id": "5b20cff38e30be99",
       "topic": "Technology",
