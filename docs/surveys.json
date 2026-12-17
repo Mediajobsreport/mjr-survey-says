@@ -1,7 +1,49 @@
 {
-  "updated_at": "2026-12-16T18:58:21.552Z",
-  "count": 97,
+  "updated_at": "2026-12-17T15:08:22.536Z",
+  "count": 98,
   "items": [
+    {
+      "id": "d6214dcb915d78dc",
+      "topic": "Family & Life",
+      "question": "What percentage of Americans revealed that have pretended to be sick, or made up a minor emergency, while visiting family for the holidays so they could rest or take a nap?",
+      "answer": "35%",
+      "stat": "35%",
+      "context": "Finding: The survey of 2,000 general population Americans revealed that 35% have pretended to be sick, or made up a minor emergency, while visiting family for the holidays so they could rest or take a nap.",
+      "talk": "Would your family or friends agree with this finding?",
+      "source": "Talker Research",
+      "source_url": "https://talker.news/2026/12/17/holiday-family-time-comes-at-a-cost-a-good-nights-sleep/",
+      "source_date": "2026-12-17",
+      "published_at": "2026-12-17",
+      "auto_generated": true
+    },
+    {
+      "id": "7566759c86191114",
+      "topic": "Health",
+      "question": "Among respondents who grew up in a “non-sleep-supportive” household, what percentage admitted this continues to affect them?",
+      "answer": "76%",
+      "stat": "76%",
+      "context": "Finding: Among respondents who grew up in a “non-sleep-supportive” household, 76% admitted this continues to affect them.",
+      "talk": "Has this changed the way you think about your own health choices?",
+      "source": "Talker Research",
+      "source_url": "https://talker.news/2026/12/17/holiday-family-time-comes-at-a-cost-a-good-nights-sleep/",
+      "source_date": "2026-12-17",
+      "published_at": "2026-12-17",
+      "auto_generated": true
+    },
+    {
+      "id": "db5624a6d2ba5785",
+      "topic": "Money",
+      "question": "How many adults say they have not donated and do not plan to before the end of the year?",
+      "answer": "3 in 10",
+      "stat": "3 in 10",
+      "context": "Finding: Three in 10 adults say they have not donated and do not plan to before the end of the year.",
+      "talk": "What type of cause are you most likely to donate to, and what makes you trust an organization enough to give?",
+      "source": "AP-NORC Center",
+      "source_url": "https://apnorc.org/projects/most-americans-have-made-a-charitable-donation-in-2026/?utm_source=rss&utm_medium=rss&utm_campaign=most-americans-have-made-a-charitable-donation-in-2026",
+      "source_date": "2026-12-17",
+      "published_at": "2026-12-17",
+      "auto_generated": true
+    },
     {
       "id": "eb04e209505efdee",
       "topic": "Life & Culture",
@@ -1324,34 +1366,6 @@
       "source_url": "https://apnorc.org/projects/most-adults-have-donated-to-charities-this-year/?utm_source=rss&utm_medium=rss&utm_campaign=most-adults-have-donated-to-charities-this-year",
       "source_date": "2025-12-22",
       "published_at": "2025-12-22",
-      "auto_generated": true
-    },
-    {
-      "id": "aca16019cc8e81d1",
-      "topic": "Life & Culture",
-      "question": "How many adults plan to go to bed before midnight on New Year’s Eve this year?",
-      "answer": "4 in 10",
-      "stat": "4 in 10",
-      "context": "Finding: About 4 in 10 adults plan to go to bed before midnight on New Year’s Eve this year.",
-      "talk": "Does this number surprise you, or does it sound about right?",
-      "source": "AP-NORC Center",
-      "source_url": "https://apnorc.org/projects/gift-cards-and-cash-are-viewed-as-more-appropriate-holiday-gifts-than-second-hand-items-or-regifting/?utm_source=rss&utm_medium=rss&utm_campaign=gift-cards-and-cash-are-viewed-as-more-appropriate-holiday-gifts-than-second-hand-items-or-regifting",
-      "source_date": "2025-12-17",
-      "published_at": "2025-12-17",
-      "auto_generated": true
-    },
-    {
-      "id": "01ff632ddc365507",
-      "topic": "Life & Culture",
-      "question": "How many people have put up holiday decorations before Thanksgiving or plan to watch sports on Christmas day?",
-      "answer": "2 in 10",
-      "stat": "2 in 10",
-      "context": "Finding: Two in 10 have put up holiday decorations before Thanksgiving or plan to watch sports on Christmas day.",
-      "talk": "Does this number surprise you, or does it sound about right?",
-      "source": "AP-NORC Center",
-      "source_url": "https://apnorc.org/projects/gift-cards-and-cash-are-viewed-as-more-appropriate-holiday-gifts-than-second-hand-items-or-regifting/?utm_source=rss&utm_medium=rss&utm_campaign=gift-cards-and-cash-are-viewed-as-more-appropriate-holiday-gifts-than-second-hand-items-or-regifting",
-      "source_date": "2025-12-17",
-      "published_at": "2025-12-17",
       "auto_generated": true
     }
   ]
