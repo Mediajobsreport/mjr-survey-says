@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-18T15:04:10.121Z",
+  "updated_at": "2026-12-19T14:15:19.385Z",
   "count": 104,
   "items": [
+    {
+      "id": "db5624a6d2ba5785",
+      "topic": "Money",
+      "question": "How many adults say they have not donated and do not plan to before the end of the year?",
+      "answer": "3 in 10",
+      "stat": "3 in 10",
+      "context": "Finding: Three in 10 adults say they have not donated and do not plan to before the end of the year.",
+      "talk": "What type of cause are you most likely to donate to, and what makes you trust an organization enough to give?",
+      "source": "AP-NORC Center",
+      "source_url": "https://apnorc.org/projects/most-americans-have-made-a-charitable-donation-in-2026/?utm_source=rss&utm_medium=rss&utm_campaign=most-americans-have-made-a-charitable-donation-in-2026",
+      "source_date": "2026-12-17",
+      "published_at": "2026-12-17",
+      "auto_generated": true
+    },
     {
       "id": "de3238793c02460e",
       "topic": "Life & Culture",
@@ -40,20 +54,6 @@
       "talk": "Does this number surprise you, or does it sound about right?",
       "source": "Talker Research",
       "source_url": "https://talker.news/2026/12/17/top-stressors-causing-holiday-overwhelm-for-adults/",
-      "source_date": "2026-12-17",
-      "published_at": "2026-12-17",
-      "auto_generated": true
-    },
-    {
-      "id": "db5624a6d2ba5785",
-      "topic": "Money",
-      "question": "How many adults say they have not donated and do not plan to before the end of the year?",
-      "answer": "3 in 10",
-      "stat": "3 in 10",
-      "context": "Finding: Three in 10 adults say they have not donated and do not plan to before the end of the year.",
-      "talk": "What type of cause are you most likely to donate to, and what makes you trust an organization enough to give?",
-      "source": "AP-NORC Center",
-      "source_url": "https://apnorc.org/projects/most-americans-have-made-a-charitable-donation-in-2026/?utm_source=rss&utm_medium=rss&utm_campaign=most-americans-have-made-a-charitable-donation-in-2026",
       "source_date": "2026-12-17",
       "published_at": "2026-12-17",
       "auto_generated": true

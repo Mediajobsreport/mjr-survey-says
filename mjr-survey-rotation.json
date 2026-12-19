@@ -1,6 +1,18 @@
 {
   "history": [
     {
+      "date": "2026-12-19",
+      "ids": [
+        "036b90519cfdc7c8",
+        "035dcc18dc4cc672",
+        "358ec744a419c501",
+        "c66d4f20a6e6f8a7",
+        "801ddef48c1eaf96",
+        "715e91c8419baefc",
+        "ipsos-human-food-20260828"
+      ]
+    },
+    {
       "date": "2026-12-18",
       "ids": [
         "de3238793c02460e",
@@ -346,18 +358,6 @@
         "cf590b09e07ffcc4",
         "87ae4f4404e6728c",
         "715e91c8419baefc"
-      ]
-    },
-    {
-      "date": "2026-11-16",
-      "ids": [
-        "a1dd2677c6e9484e",
-        "01ff250d5e3fb032",
-        "f0f7a0b55993e408",
-        "d0cb5df0758a6604",
-        "801ddef48c1eaf96",
-        "ipsos-fastfood-human-20260828",
-        "5082294ac5389b54"
       ]
     }
   ]
