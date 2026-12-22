@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T17:57:26.667Z",
-  "count": 104,
+  "updated_at": "2026-12-22T15:55:24.594Z",
+  "count": 102,
   "items": [
     {
       "id": "db5624a6d2ba5785",
@@ -241,20 +241,6 @@
       "auto_generated": true
     },
     {
-      "id": "4787a8b4a315dcbd",
-      "topic": "Life & Culture",
-      "question": "What percentage of U.S. adults are ‘Very’ Interested in History, and Their Interest Extends Beyond Documentaries?",
-      "answer": "42%",
-      "stat": "42%",
-      "context": "Finding: 42% of U.S. Adults Are ‘Very’ Interested in History, and Their Interest Extends Beyond Documentaries",
-      "talk": "Does this number surprise you, or does it sound about right?",
-      "source": "CivicScience",
-      "source_url": "https://civicscience.com/42-of-u-s-adults-are-very-interested-in-history-and-their-interest-extends-beyond-just-documentaries/",
-      "source_date": "2026-12-08",
-      "published_at": "2026-12-08",
-      "auto_generated": true
-    },
-    {
       "id": "cffbc1ca35eb7317",
       "topic": "Life & Culture",
       "question": "What percentage of Americans say they have changed how they celebrate in at least one way compared with a few years ago?",
@@ -264,6 +250,20 @@
       "talk": "Does this number surprise you, or does it sound about right?",
       "source": "The Harris Poll",
       "source_url": "https://theharrispoll.com/articles/how-americans-plan-to-celebrate-in-2027/",
+      "source_date": "2026-12-08",
+      "published_at": "2026-12-08",
+      "auto_generated": true
+    },
+    {
+      "id": "4787a8b4a315dcbd",
+      "topic": "Life & Culture",
+      "question": "What percentage of U.S. adults are ‘Very’ Interested in History, and Their Interest Extends Beyond Documentaries?",
+      "answer": "42%",
+      "stat": "42%",
+      "context": "Finding: 42% of U.S. Adults Are ‘Very’ Interested in History, and Their Interest Extends Beyond Documentaries",
+      "talk": "Does this number surprise you, or does it sound about right?",
+      "source": "CivicScience",
+      "source_url": "https://civicscience.com/42-of-u-s-adults-are-very-interested-in-history-and-their-interest-extends-beyond-just-documentaries/",
       "source_date": "2026-12-08",
       "published_at": "2026-12-08",
       "auto_generated": true
@@ -1422,34 +1422,6 @@
       "source_url": "https://apnorc.org/projects/crowdfunding-contributions-tend-to-be-small-donations-to-help-others-in-need/?utm_source=rss&utm_medium=rss&utm_campaign=crowdfunding-contributions-tend-to-be-small-donations-to-help-others-in-need",
       "source_date": "2026-01-08",
       "published_at": "2026-01-08",
-      "auto_generated": true
-    },
-    {
-      "id": "14d39b8d25fbf148",
-      "topic": "Money",
-      "question": "Among adults who made charitable donations, how many gave money to someone they knew personally, donated while checking out at a store, or provided non-financial support to people in their community?",
-      "answer": "4 in 10",
-      "stat": "4 in 10",
-      "context": "Finding: About 4 in 10 gave money to someone they knew personally, donated while checking out at a store, or provided non-financial support to people in their community.",
-      "talk": "What type of cause are you most likely to donate to, and what makes you trust an organization enough to give?",
-      "source": "AP-NORC Center",
-      "source_url": "https://apnorc.org/projects/most-adults-have-donated-to-charities-this-year/?utm_source=rss&utm_medium=rss&utm_campaign=most-adults-have-donated-to-charities-this-year",
-      "source_date": "2025-12-22",
-      "published_at": "2025-12-22",
-      "auto_generated": true
-    },
-    {
-      "id": "a71d3137e8948dc3",
-      "topic": "Family & Life",
-      "question": "How many people have received assistance from a government program or a family member outside their household?",
-      "answer": "2 in 10",
-      "stat": "2 in 10",
-      "context": "Finding: Two in 10 have received assistance from a government program or a family member outside their household.",
-      "talk": "What type of cause are you most likely to donate to, and what makes you trust an organization enough to give?",
-      "source": "AP-NORC Center",
-      "source_url": "https://apnorc.org/projects/most-adults-have-donated-to-charities-this-year/?utm_source=rss&utm_medium=rss&utm_campaign=most-adults-have-donated-to-charities-this-year",
-      "source_date": "2025-12-22",
-      "published_at": "2025-12-22",
       "auto_generated": true
     }
   ]

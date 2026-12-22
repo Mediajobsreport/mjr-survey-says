@@ -1,6 +1,18 @@
 {
   "history": [
     {
+      "date": "2026-12-22",
+      "ids": [
+        "cb4f08b618dccc5c",
+        "7e1eb643cdfa044b",
+        "01ff250d5e3fb032",
+        "c17449d924fe4d3b",
+        "8acafbcf2792490f",
+        "456f9b4a1e4abbf2",
+        "pew-ai-work-20260617"
+      ]
+    },
+    {
       "date": "2026-12-21",
       "ids": [
         "b580354c5b99c631",
@@ -346,18 +358,6 @@
         "f64dddda503b1d19",
         "f9d61a1a91e65df3",
         "ipsos-human-food-20260828"
-      ]
-    },
-    {
-      "date": "2026-11-19",
-      "ids": [
-        "feabe01998461467",
-        "7e7c3b29f4d26ca5",
-        "dfc16bc84bdd661c",
-        "0d112c1a59d5317d",
-        "a5a0027251a14974",
-        "9ef20ba8a084536b",
-        "pew-ai-work-20260617"
       ]
     }
   ]
