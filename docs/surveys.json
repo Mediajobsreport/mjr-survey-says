@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T15:50:20.371Z",
-  "count": 102,
+  "updated_at": "2026-12-24T15:44:04.578Z",
+  "count": 104,
   "items": [
     {
       "id": "db5624a6d2ba5785",
@@ -420,6 +420,34 @@
       "source_url": "https://theharrispoll.com/articles/america-this-week-november-12-2026/",
       "source_date": "2026-11-12",
       "published_at": "2026-11-12",
+      "auto_generated": true
+    },
+    {
+      "id": "bf896151bd54685e",
+      "topic": "Life & Culture",
+      "question": "What percentage of shoppers won’t trade Asked what would make the season feel successful chose meaningful time with people they care about?",
+      "answer": "45%",
+      "stat": "45%",
+      "context": "Finding: Connection is the one thing shoppers won’t trade Asked what would make the season feel successful, 45% chose meaningful time with people they care about.",
+      "talk": "Does this number surprise you, or does it sound about right?",
+      "source": "The Harris Poll",
+      "source_url": "https://theharrispoll.com/articles/the-holiday-edit-what-shoppers-wont-cut/",
+      "source_date": "2026-11-06",
+      "published_at": "2026-11-06",
+      "auto_generated": true
+    },
+    {
+      "id": "628c90350f114eb0",
+      "topic": "Shopping",
+      "question": "What percentage of shoppers say sales and discounts aren’t as good as they used to be?",
+      "answer": "79%",
+      "stat": "79%",
+      "context": "Finding: 79% of shoppers say sales and discounts aren’t as good as they used to be.",
+      "talk": "What purchase or shopping habit have you changed the most lately?",
+      "source": "The Harris Poll",
+      "source_url": "https://theharrispoll.com/articles/the-holiday-edit-what-shoppers-wont-cut/",
+      "source_date": "2026-11-06",
+      "published_at": "2026-11-06",
       "auto_generated": true
     },
     {
