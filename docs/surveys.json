@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T15:24:05.970Z",
-  "count": 104,
+  "updated_at": "2026-12-28T19:08:47.259Z",
+  "count": 103,
   "items": [
     {
       "id": "db5624a6d2ba5785",
@@ -1370,20 +1370,6 @@
       "source_url": "https://www.pewresearch.org/short-reads/2026/07/13/nearly-6-in-10-young-women-get-health-and-wellness-information-from-influencers/",
       "source_date": "2026-07-13",
       "published_at": "2026-07-13",
-      "auto_generated": true
-    },
-    {
-      "id": "d1742de88f3dab50",
-      "topic": "Life & Culture",
-      "question": "What percentage of Americans say they’ve ridden in a driverless car?",
-      "answer": "5%",
-      "stat": "5%",
-      "context": "Finding: 5% of Americans say they’ve ridden in a driverless car",
-      "talk": "Does this number surprise you, or does it sound about right?",
-      "source": "Pew Research Center",
-      "source_url": "https://www.pewresearch.org/short-reads/2026/07/01/5-of-americans-say-theyve-ridden-in-a-driverless-car/",
-      "source_date": "2026-07-01",
-      "published_at": "2026-07-01",
       "auto_generated": true
     },
     {
