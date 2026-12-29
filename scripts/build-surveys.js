@@ -902,6 +902,20 @@ function pickWidgetItems(items) {
   return picked;
 }
 
+function prepSourceUrl(raw) {
+  if (typeof raw !== 'string' || raw !== raw.trim() || !/^https?:\/\//i.test(raw) || /[\x00-\x20\x7f]/.test(raw)) return raw;
+  let u; try { u = new URL(raw); } catch { return raw; }
+  const host = u.hostname.toLowerCase().replace(/\.$/, '');
+  if (u.username || u.password || u.port || host === 'mediajobsreport.com' || host.endsWith('.mediajobsreport.com')) return raw;
+  const keys = new Set(Array.from(u.searchParams.keys(), k => k.toLowerCase()));
+  if ([...keys].some(k => /^(?:signature|sig|token|access_token|auth|authorization|key|api_key|apikey|password|code|state|expires|x-amz-.*|x-goog-.*|policy|key-pair-id)$/.test(k))) return raw;
+  const tags = {utm_source:'mediajobsreport', utm_medium:'referral', utm_campaign:'mjr_prep'};
+  const additions = Object.entries(tags).filter(([k]) => !keys.has(k)).map(([k,v]) => k+'='+v);
+  if (!additions.length) return raw;
+  const i=raw.indexOf('#'), base=i<0?raw:raw.slice(0,i), hash=i<0?'':raw.slice(i);
+  return base+(base.includes('?')?(/[?&]$/.test(base)?'':'&'):'?')+additions.join('&')+hash;
+}
+
 function buildWidgetHtml(items, limit = 3) {
   const picked = pickWidgetItems(items).slice(0, limit);
   const topics = [...new Set(picked.map(x => x.topic))].sort();
@@ -915,7 +929,7 @@ function buildWidgetHtml(items, limit = 3) {
     <p class="mjrss-question">${escapeHtml(item.question)}</p>
     <p class="mjrss-context"><strong>Answer:</strong> ${escapeHtml(item.answer || item.stat)}${item.context ? ` — ${escapeHtml(item.context)}` : ''}</p>
     <p class="mjrss-talk"><strong>Talk About It:</strong> ${escapeHtml(item.talk || talkForFinding(item.topic, item.question))}</p>
-    <div class="mjrss-source"><strong>Source:</strong> <a href="${escapeHtml(item.source_url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.source)}</a></div>
+    <div class="mjrss-source"><strong>Source:</strong> <a href="${escapeHtml(prepSourceUrl(item.source_url))}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.source)}</a></div>
   </div>
   <div class="mjrss-statbox"><span class="mjrss-stat">${escapeHtml(item.stat)}</span><span class="mjrss-answerlabel">Answer</span></div>
 </article>`).join('\n');
