@@ -1,6 +1,18 @@
 {
   "history": [
     {
+      "date": "2026-12-30",
+      "ids": [
+        "eb04e209505efdee",
+        "7e1eb643cdfa044b",
+        "01ff250d5e3fb032",
+        "a3b83c80e9c9d3fd",
+        "ed72a0a5900fc135",
+        "8acafbcf2792490f",
+        "f64dddda503b1d19"
+      ]
+    },
+    {
       "date": "2026-12-29",
       "ids": [
         "7f9bae0545b59620",
@@ -346,18 +358,6 @@
         "14f6c23b2aac62ff",
         "5b8219cf60d8502f",
         "ipsos-streaming-cancel-20260424"
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "ids": [
-        "7dd16e29e800df83",
-        "a3b83c80e9c9d3fd",
-        "e72afa382c8f1623",
-        "f64dddda503b1d19",
-        "f9d61a1a91e65df3",
-        "9c6fe0d57e491b42",
-        "ipsos-human-food-20260828"
       ]
     }
   ]
